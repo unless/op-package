@@ -6,4 +6,4 @@
 	url = https://github.com/kenzok8/openwrt-daede
 [submodule "taskplan"]
 	path = taskplan
-	url = https://github.com/sirpdboy/luci-app-taskplan
+	url = https://github.com/unless/luci-app-taskplan
