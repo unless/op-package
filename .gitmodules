@@ -8,3 +8,7 @@
 	path = ztemeshd
 	url = https://github.com/unless/luci-app-ztemeshd.git
 	branch = main
+[submodule "v2ray-geodata"]
+	path = v2ray-geodata
+	url = https://github.com/unless/v2ray-geodata.git
+	branch = master
