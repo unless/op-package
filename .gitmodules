@@ -1,0 +1,3 @@
+[submodule "rtl9617c-fxs"]
+	path = rtl9617c-fxs
+	url = https://github.com/crysister/rtl9617c-fxs.git
