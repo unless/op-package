@@ -1,3 +1,9 @@
 [submodule "rtl9617c-fxs"]
 	path = rtl9617c-fxs
 	url = https://github.com/crysister/rtl9617c-fxs.git
+[submodule "daede"]
+	path = daede
+	url = https://github.com/kenzok8/openwrt-daede
+[submodule "taskplan"]
+	path = taskplan
+	url = https://github.com/sirpdboy/luci-app-taskplan
